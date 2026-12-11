@@ -105,7 +105,8 @@
  <div class="wrap ai-in">
   <div class="ai-txt rv">
    <h2 class="title" id="aiH" data-i="aiH">AI that speaks the language of your media</h2>
-   <p class="lead" data-i="aiP">Ask a question in plain language and get an answer, or a full report, in seconds.</p>
+   <p class="lead" data-i="aiP">Acumen AI brings several AI tools together across all your coverage, in every language we monitor. Here is what each one does:</p>
+   <ul class="aitools" id="aitools"></ul>
    <div class="chat" id="chat" aria-live="off">
     <div class="q"><span id="typed"></span><span class="car" aria-hidden="true"></span></div>
     <div class="a" id="ans"><span class="av" id="avIc"></span>
@@ -154,6 +155,7 @@
 
 <section class="sec" id="insights" style="padding-top:0" aria-labelledby="dH">
  <div class="wrap">
+  <div class="news rv" id="news" aria-labelledby="nwH"><div class="news-head"><h2 id="nwH" data-i="nwH">What’s new at Acumen</h2><p data-i="nwP">Latest launches and updates.</p></div><div class="news-list" id="newsList"></div></div>
   <div class="dg-in rv" style="background:var(--tint);padding:clamp(24px,4vw,40px)" id="digest">
    <div><h2 id="dH" style="font-size:clamp(24px,2.4vw,30px);font-weight:400;color:var(--accent)" data-i="dH">Media Digest Subscription</h2><p style="margin-top:8px;color:var(--grey-2)" data-i="dP">Subscribe to receive a daily roundup of your industry news.</p></div>
    <div><form class="dg-form" id="dform" novalidate style="margin-top:0"><label><span data-i="fMail">Work email</span><input name="email" type="email" autocomplete="email" required aria-describedby="dErr"></label><button class="btn btn-a" type="submit" data-i="dBtn">Subscribe</button></form><p id="dErr" class="ferr" role="alert" hidden data-i="dErr">Enter a valid work email, for example name@company.com.</p>

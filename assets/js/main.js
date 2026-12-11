@@ -15,6 +15,8 @@ function apply(){const r=document.documentElement;r.lang=lang;r.dir=RTL.includes
  $('#mcard').innerHTML=MON[lang].map(([k,h,f,p])=>`<div class="mitem">${MI[k]}<h3>${esc(h)}</h3><span class="fig">${esc(f)}</span><p>${esc(p)}</p><a class="more" href="coverage/index.html#${COVA[k]||''}"><span>${esc(D.learn)}</span>${ARR}</a></div>`).join('');
  $('#diff').innerHTML=DIFF[lang].map(([k,h,p])=>`<div class="dcell">${SVG(DI[k],'',1.4)}<h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
  renderPlat();renderAI();
+ if($('#aitools'))$('#aitools').innerHTML=AIT[lang].map(([h,p])=>`<li><b>${esc(h)}</b><span>${esc(p)}</span></li>`).join('');
+ if($('#newsList'))$('#newsList').innerHTML=NEW[lang].map(([d,h,p])=>`<article class="nitem"><span class="nd num">${esc(d)}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('');
  $('#tiles').innerHTML=SOL[lang].map(([k,h,p],i)=>`<a class="tile t${i+1}" href="${k==='svc'?'#research':k==='data'?'contact/index.html':'solutions/index.html#'+k}">${SVG(TI[k])}<span class="tag">${esc(TAG[lang][i])}</span><h3>${esc(h)}</h3><p>${esc(p)}</p><span class="go">${esc(D.learn)} ${ARR}</span></a>`).join('');
  $('#flow').innerHTML=FLOW[lang].map(([k,h],i)=>`<div class="fstep"><span class="dot">${SVG(FI[k],'',1.5)}</span><span class="k num">0${i+1}</span><h3>${esc(h)}</h3></div>`).join('');
  $('#rlist').innerHTML=RT[lang].map(([t,d])=>`<div><b><i></i>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
